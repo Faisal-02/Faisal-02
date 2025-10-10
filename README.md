@@ -1,5 +1,5 @@
 # 💫 About Me
-A fresh graduate software engineer sharing my journey of learning and creating cool stuff. My main focus is mobile development with Flutter and crafting awesome UI/UX designs. For fun, sometimes I jump into game development using C++ and Unreal Engine.<br>
+A software engineer sharing my journey of learning and creating cool stuff. My main focus is mobile development with Flutter and crafting awesome UI/UX designs. For fun, sometimes I jump into game development using C++ and Unreal Engine.<br>
 
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faisal-al-shammari-960aa8348) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:faisal.work432@gmail.com) 
